@@ -1,2 +1,2 @@
 # Implemented Features
-FR01 Client Regestration
+## FR03; Implementing user profile manage
